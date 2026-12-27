@@ -22,7 +22,7 @@
       <a href="https://github.com/BrikalAdhitama/BitChord-Win11"><strong>BitChord — Windows 11 Edition</strong></a><br />
       <sub><code>TypeScript</code> · <code>Electron</code> · <code>React</code> · <code>Vite</code></sub>
       <p>
-        Custom Windows 11 matte edition of BitChord Desktop featuring live OS accent syncing, Adaptive Cover Art theming, real-time Audio Visualizer, 10-band Parametric EQ, local Replay stats, multi-profile switching, taskbar progress, and in-app offline playback.
+        Custom Windows 11 matte edition of BitChord Desktop featuring live OS accent syncing, Adaptive Cover Art theming, Floating Always-on-Top Mini Player, real-time Audio Visualizer, 10-band Parametric EQ, local Replay stats, multi-profile switching, taskbar progress, and in-app offline playback.
       </p>
       <a href="https://github.com/BrikalAdhitama/BitChord-Win11/releases/latest">Latest Release</a> · <a href="https://github.com/BrikalAdhitama/BitChord-Win11">Repository</a>
     </td>
@@ -37,12 +37,12 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/BrikalAdhitama/CIHUY-ControlItHoldYourself"><strong>CIHUY — Control It, Hold Yourself</strong></a><br />
+      <a href="https://github.com/BrikalAdhitama/Project-CIHUY"><strong>CIHUY — Control It, Hold Yourself</strong></a><br />
       <sub><code>Dart</code> · <code>Flutter</code></sub>
       <p>
         Cross-platform mobile application designed to support smoking cessation therapy with progress tracking, daily habit reinforcement, and guided recovery flows.
       </p>
-      <a href="https://github.com/BrikalAdhitama/CIHUY-ControlItHoldYourself">Repository</a>
+      <a href="https://github.com/BrikalAdhitama/Project-CIHUY">Repository</a>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/BrikalAdhitama/suarakotanews"><strong>Suarakota News</strong></a><br />
@@ -67,6 +67,7 @@ Contributing desktop fixes, Windows UX improvements, and player features upstrea
 | [#117](https://github.com/TeamBitChord/BitChord-PC/pull/117) | Fix frameless top window drag strip blocking search bar, full-screen collapse button, and page back buttons (`#112`) |
 | [#118](https://github.com/TeamBitChord/BitChord-PC/pull/118) | Clickable "Playing from" playlist & collection source link on full-screen Now Playing & Up Next (`#104`) |
 | [#119](https://github.com/TeamBitChord/BitChord-PC/pull/119) | True OS full-screen mode above the Windows taskbar for frameless windows + native `F11` shortcut |
+| [#120](https://github.com/TeamBitChord/BitChord-PC/pull/120) | Parse unlinked YouTube Music artist credits and prevent uncredited `TrackMatcher` false positives |
 
 <br />
 
