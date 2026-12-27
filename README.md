@@ -9,7 +9,7 @@
 <br />
 
 <p align="center">
-  Hi, I'm <strong>Brikal Adhitama Santoso</strong> — a developer from Indonesia building polished <strong>Windows 11 desktop apps</strong>, <strong>web &amp; mobile experiences</strong>, and <strong>indie games</strong>. Currently maintaining <a href="https://github.com/BrikalAdhitama/BitChord-Win11"><strong>BitChord Win11 Edition</strong></a> and contributing upstream to <a href="https://github.com/TeamBitChord/BitChord-PC"><strong>TeamBitChord/BitChord-PC</strong></a>.
+  Hi, I'm <strong>Brikal Adhitama Santoso</strong> — a developer from Indonesia building polished <strong>Windows 11 desktop apps</strong>, <strong>web &amp; mobile experiences</strong>, and <strong>indie games</strong>. Currently maintaining <a href="https://github.com/BrikalAdhitama/BitChord-Win11"><strong>BitChord Win11 Edition</strong></a> and contributing upstream to <a href="https://github.com/TeamBitChord/BitChord-PC"><strong>TeamBitChord/BitChord-PC</strong></a> &amp; <a href="https://github.com/TeamBitChord/BitChord"><strong>TeamBitChord/BitChord</strong></a>.
 </p>
 
 <br />
@@ -45,12 +45,12 @@
       <a href="https://github.com/BrikalAdhitama/Project-CIHUY">Repository</a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/BrikalAdhitama/suarakotanews"><strong>Suarakota News</strong></a><br />
-      <sub><code>Vue 3</code> · <code>Vite</code></sub>
+      <a href="https://sipenta-five.vercel.app"><strong>SIPENTA — Thesis Seminar Scheduling</strong></a><br />
+      <sub><code>Nuxt 3</code> · <code>Capacitor</code> · <code>Supabase</code> · <code>Python</code> · <code>FastAPI</code></sub>
       <p>
-        Authentic local news portal built with Vue 3 and Vite as an interactive cinematography web prop for the film <em>Jerat Sukma</em>.
+        Multiplatform web and native mobile application for automated university thesis seminar scheduling (<em>Sempro &amp; Semhas</em>), powered by Supabase and a custom Python Genetic Algorithm microservice.
       </p>
-      <a href="https://github.com/BrikalAdhitama/suarakotanews">Repository</a>
+      <a href="https://sipenta-five.vercel.app">Live App</a> · <sub>Private Repository</sub>
     </td>
   </tr>
 </table>
@@ -59,15 +59,16 @@
 
 ### Open-Source Contributions
 
-Contributing desktop fixes, Windows UX improvements, and player features upstream to **[TeamBitChord/BitChord-PC](https://github.com/TeamBitChord/BitChord-PC)**:
+Contributing desktop fixes, Windows UX improvements, and track-matching fixes upstream to **[TeamBitChord/BitChord-PC](https://github.com/TeamBitChord/BitChord-PC)** and **[TeamBitChord/BitChord](https://github.com/TeamBitChord/BitChord)**:
 
-| PR | Summary |
-| :--- | :--- |
-| [#116](https://github.com/TeamBitChord/BitChord-PC/pull/116) | Live playback progress indicator on the Windows taskbar (`BrowserWindow.setProgressBar`) with Settings toggle |
-| [#117](https://github.com/TeamBitChord/BitChord-PC/pull/117) | Fix frameless top window drag strip blocking search bar, full-screen collapse button, and page back buttons (`#112`) |
-| [#118](https://github.com/TeamBitChord/BitChord-PC/pull/118) | Clickable "Playing from" playlist & collection source link on full-screen Now Playing & Up Next (`#104`) |
-| [#119](https://github.com/TeamBitChord/BitChord-PC/pull/119) | True OS full-screen mode above the Windows taskbar for frameless windows + native `F11` shortcut |
-| [#120](https://github.com/TeamBitChord/BitChord-PC/pull/120) | Parse unlinked YouTube Music artist credits and prevent uncredited `TrackMatcher` false positives |
+| Repository | PR | Summary |
+| :--- | :--- | :--- |
+| `BitChord` | [#2690](https://github.com/TeamBitChord/BitChord/pull/2690) | Stop treating uncredited candidates as verified artist matches in Kotlin `TrackMatcher` |
+| `BitChord-PC` | [#120](https://github.com/TeamBitChord/BitChord-PC/pull/120) | Parse unlinked YouTube Music artist credits and prevent uncredited `TrackMatcher` false positives |
+| `BitChord-PC` | [#119](https://github.com/TeamBitChord/BitChord-PC/pull/119) | True OS full-screen mode above the Windows taskbar for frameless windows + native `F11` shortcut |
+| `BitChord-PC` | [#118](https://github.com/TeamBitChord/BitChord-PC/pull/118) | Clickable "Playing from" playlist & collection source link on full-screen Now Playing & Up Next (`#104`) |
+| `BitChord-PC` | [#117](https://github.com/TeamBitChord/BitChord-PC/pull/117) | Fix frameless top window drag strip blocking search bar, full-screen collapse button, and page back buttons (`#112`) |
+| `BitChord-PC` | [#116](https://github.com/TeamBitChord/BitChord-PC/pull/116) | Live playback progress indicator on the Windows taskbar (`BrowserWindow.setProgressBar`) with Settings toggle |
 
 <br />
 
@@ -78,6 +79,7 @@ Contributing desktop fixes, Windows UX improvements, and player features upstrea
   <img src="https://img.shields.io/badge/Electron-1B1E27?style=for-the-badge&logo=electron&logoColor=9FEAF9" alt="Electron" />
   <img src="https://img.shields.io/badge/React-1B1E27?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
   <img src="https://img.shields.io/badge/Vue.js-1B1E27?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D" alt="Vue.js" />
+  <img src="https://img.shields.io/badge/Nuxt_3-1B1E27?style=for-the-badge&logo=nuxtdotjs&logoColor=00DC82" alt="Nuxt 3" />
   <img src="https://img.shields.io/badge/Vite-1B1E27?style=for-the-badge&logo=vite&logoColor=646CFF" alt="Vite" />
   <img src="https://img.shields.io/badge/Tailwind_CSS-1B1E27?style=for-the-badge&logo=tailwindcss&logoColor=38BDF8" alt="Tailwind CSS" />
 </p>
@@ -85,9 +87,10 @@ Contributing desktop fixes, Windows UX improvements, and player features upstrea
   <img src="https://img.shields.io/badge/Flutter-1B1E27?style=for-the-badge&logo=flutter&logoColor=02569B" alt="Flutter" />
   <img src="https://img.shields.io/badge/Dart-1B1E27?style=for-the-badge&logo=dart&logoColor=0175C2" alt="Dart" />
   <img src="https://img.shields.io/badge/Python-1B1E27?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python" />
+  <img src="https://img.shields.io/badge/FastAPI-1B1E27?style=for-the-badge&logo=fastapi&logoColor=009688" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/Supabase-1B1E27?style=for-the-badge&logo=supabase&logoColor=3FCF8E" alt="Supabase" />
   <img src="https://img.shields.io/badge/Godot_4-1B1E27?style=for-the-badge&logo=godotengine&logoColor=478CBF" alt="Godot 4" />
-  <img src="https://img.shields.io/badge/Node.js-1B1E27?style=for-the-badge&logo=nodedotjs&logoColor=5FA04E" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Git-1B1E27?style=for-the-badge&logo=git&logoColor=F05032" alt="Git" />
+  <img src="https://img.shields.io/badge/Kotlin-1B1E27?style=for-the-badge&logo=kotlin&logoColor=7F52FF" alt="Kotlin" />
 </p>
 
 <br />
