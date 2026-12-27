@@ -1,0 +1,109 @@
+<svg width="900" height="220" viewBox="0 0 900 220" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Brikal Adhitama — Desktop Apps, Web &amp; Mobile, Indie Games">
+  <title>Brikal Adhitama</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="900" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#13151B"/>
+      <stop offset="60%" stop-color="#171922"/>
+      <stop offset="100%" stop-color="#1B1D28"/>
+    </linearGradient>
+    <radialGradient id="accentGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(745 48) rotate(138) scale(340 230)">
+      <stop offset="0%" stop-color="#726DA0" stop-opacity="0.28"/>
+      <stop offset="55%" stop-color="#726DA0" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#726DA0" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="leftGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(110 210) rotate(-25) scale(280 140)">
+      <stop offset="0%" stop-color="#5B568A" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#5B568A" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cardBg" x1="600" y1="32" x2="864" y2="188" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E202B"/>
+      <stop offset="100%" stop-color="#171923"/>
+    </linearGradient>
+    <linearGradient id="barGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#B9B5E8"/>
+      <stop offset="100%" stop-color="#726DA0"/>
+    </linearGradient>
+    <pattern id="dotGrid" x="0" y="0" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#8B86C4" fill-opacity="0.16"/>
+    </pattern>
+    <clipPath id="outerClip">
+      <rect x="0.5" y="0.5" width="899" height="219" rx="16"/>
+    </clipPath>
+    <style>
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif; }
+      .mono { font-family: 'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .eq { transform-box: fill-box; transform-origin: bottom center; animation: eqPulse 2.4s ease-in-out infinite; }
+      .eq2 { animation-duration: 1.9s; animation-delay: -0.4s; }
+      .eq3 { animation-duration: 2.7s; animation-delay: -1.1s; }
+      .eq4 { animation-duration: 2.1s; animation-delay: -0.7s; }
+      .eq5 { animation-duration: 2.5s; animation-delay: -1.6s; }
+      @keyframes eqPulse {
+        0%, 100% { transform: scaleY(0.45); opacity: 0.72; }
+        50% { transform: scaleY(1); opacity: 1; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .eq { animation: none; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#outerClip)">
+    <rect width="900" height="220" fill="url(#bg)"/>
+    <rect width="900" height="220" fill="url(#accentGlow)"/>
+    <rect width="900" height="220" fill="url(#leftGlow)"/>
+    <rect x="520" y="0" width="380" height="220" fill="url(#dotGrid)" opacity="0.55"/>
+
+    <!-- Top accent hairline -->
+    <rect x="36" y="0" width="112" height="2.5" rx="1.25" fill="#8B86C4" opacity="0.9"/>
+
+    <!-- Status pill -->
+    <g transform="translate(36, 36)">
+      <rect width="206" height="26" rx="13" fill="#1F222E" stroke="#313547" stroke-width="1"/>
+      <circle cx="15" cy="13" r="3.5" fill="#8B86C4"/>
+      <text x="27" y="16.8" fill="#B6B3DC" font-size="10.5" font-weight="600" letter-spacing="0.9" class="mono">INDONESIA · DEVELOPER</text>
+    </g>
+
+    <!-- Main heading -->
+    <text x="36" y="114" fill="#F4F5F9" font-size="38" font-weight="700" letter-spacing="-0.8" class="sans">Brikal Adhitama</text>
+    <text x="36" y="146" fill="#A5ABC0" font-size="15.5" font-weight="500" class="sans">Desktop Apps · Web &amp; Mobile · Indie Games</text>
+    <text x="36" y="178" fill="#71778E" font-size="12.5" font-weight="400" class="sans">Crafting matte Windows 11 desktop software, cross-platform apps &amp; open-source tooling.</text>
+
+    <!-- Right Win11 Matte Mini-Window Card -->
+    <g transform="translate(600, 32)">
+      <rect width="264" height="156" rx="12" fill="url(#cardBg)" stroke="#2E3142" stroke-width="1"/>
+      <!-- Mini titlebar -->
+      <line x1="0" y1="30" x2="264" y2="30" stroke="#282B3A" stroke-width="1"/>
+      <circle cx="16" cy="15" r="3.5" fill="#8B86C4"/>
+      <text x="27" y="18.5" fill="#9FA5BA" font-size="10.5" font-weight="600" class="mono">bitchord-win11</text>
+      <!-- Win11 window glyphs -->
+      <line x1="210" y1="15.5" x2="218" y2="15.5" stroke="#6E748A" stroke-width="1.2" stroke-linecap="round"/>
+      <rect x="227" y="11.5" width="7.5" height="7.5" rx="1" stroke="#6E748A" stroke-width="1.2"/>
+      <path d="M244 11.5L251.5 19M251.5 11.5L244 19" stroke="#6E748A" stroke-width="1.2" stroke-linecap="round"/>
+
+      <!-- Equalizer / Visualizer bars -->
+      <g transform="translate(22, 46)">
+        <rect class="eq eq2" x="0"   y="26" width="8" height="36" rx="4" fill="url(#barGrad)"/>
+        <rect class="eq eq3" x="15"  y="12" width="8" height="50" rx="4" fill="url(#barGrad)"/>
+        <rect class="eq eq4" x="30"  y="20" width="8" height="42" rx="4" fill="url(#barGrad)"/>
+        <rect class="eq eq5" x="45"  y="4"  width="8" height="58" rx="4" fill="url(#barGrad)"/>
+        <rect class="eq"     x="60"  y="16" width="8" height="46" rx="4" fill="url(#barGrad)"/>
+        <rect class="eq eq2" x="75"  y="8"  width="8" height="54" rx="4" fill="url(#barGrad)"/>
+        <rect class="eq eq4" x="90"  y="22" width="8" height="40" rx="4" fill="url(#barGrad)"/>
+        <rect class="eq eq3" x="105" y="2"  width="8" height="60" rx="4" fill="url(#barGrad)"/>
+        <rect class="eq eq5" x="120" y="14" width="8" height="48" rx="4" fill="url(#barGrad)"/>
+        <rect class="eq eq2" x="135" y="24" width="8" height="38" rx="4" fill="url(#barGrad)"/>
+        <rect class="eq"     x="150" y="10" width="8" height="52" rx="4" fill="url(#barGrad)"/>
+        <rect class="eq eq4" x="165" y="18" width="8" height="44" rx="4" fill="url(#barGrad)"/>
+        <rect class="eq eq3" x="180" y="28" width="8" height="34" rx="4" fill="url(#barGrad)"/>
+        <rect class="eq eq5" x="195" y="20" width="8" height="42" rx="4" fill="url(#barGrad)"/>
+        <rect class="eq eq2" x="210" y="32" width="8" height="30" rx="4" fill="url(#barGrad)"/>
+      </g>
+
+      <!-- Footer metadata inside card -->
+      <line x1="16" y1="122" x2="248" y2="122" stroke="#282B3A" stroke-width="1"/>
+      <text x="16" y="141" fill="#8B91A7" font-size="10.2" class="mono">TS · Electron · Vue · Flutter · Godot</text>
+    </g>
+  </g>
+
+  <rect x="0.5" y="0.5" width="899" height="219" rx="16" stroke="#2A2D3C" stroke-width="1"/>
+</svg>
