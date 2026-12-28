@@ -18,12 +18,12 @@
     <g transform="translate(24, 54)">
       <rect width="190" height="38" rx="8" fill="#1B1E27" stroke="#262A38" stroke-width="1"/>
       <text x="12" y="23.5" fill="#8D93A8" font-size="11.5" font-weight="500" class="sans">Contributions (1y)</text>
-      <text x="178" y="24" text-anchor="end" fill="#F4F5FA" font-size="14" font-weight="700" class="mono">39</text>
+      <text x="178" y="24" text-anchor="end" fill="#F4F5FA" font-size="14" font-weight="700" class="mono">55</text>
     </g>
     <g transform="translate(228, 54)">
       <rect width="190" height="38" rx="8" fill="#1B1E27" stroke="#262A38" stroke-width="1"/>
       <text x="12" y="23.5" fill="#8D93A8" font-size="11.5" font-weight="500" class="sans">Pull Requests</text>
-      <text x="178" y="24" text-anchor="end" fill="#F4F5FA" font-size="14" font-weight="700" class="mono">9</text>
+      <text x="178" y="24" text-anchor="end" fill="#F4F5FA" font-size="14" font-weight="700" class="mono">16</text>
     </g>
     <g transform="translate(24, 100)">
       <rect width="190" height="38" rx="8" fill="#1B1E27" stroke="#262A38" stroke-width="1"/>
@@ -33,11 +33,11 @@
     <g transform="translate(228, 100)">
       <rect width="190" height="38" rx="8" fill="#1B1E27" stroke="#262A38" stroke-width="1"/>
       <text x="12" y="23.5" fill="#8D93A8" font-size="11.5" font-weight="500" class="sans">Followers</text>
-      <text x="178" y="24" text-anchor="end" fill="#F4F5FA" font-size="14" font-weight="700" class="mono">12</text>
+      <text x="178" y="24" text-anchor="end" fill="#F4F5FA" font-size="14" font-weight="700" class="mono">14</text>
     </g>
-  <path d="M24,184 L41.1,184 L58.3,184 L75.4,184 L92.5,184 L109.7,184 L126.8,184 L143.9,184 L161,176 L178.2,184 L195.3,184 L212.4,184 L229.6,184 L246.7,182 L263.8,184 L281,184 L298.1,184 L315.2,174 L332.3,166 L349.5,184 L366.6,184 L383.7,184 L400.9,184 L418,154 L418.0,186.0 L24.0,186.0 Z" fill="url(#sparkFill-dark)"/>
-  <path d="M24,184 L41.1,184 L58.3,184 L75.4,184 L92.5,184 L109.7,184 L126.8,184 L143.9,184 L161,176 L178.2,184 L195.3,184 L212.4,184 L229.6,184 L246.7,182 L263.8,184 L281,184 L298.1,184 L315.2,174 L332.3,166 L349.5,184 L366.6,184 L383.7,184 L400.9,184 L418,154" stroke="#8B86C4" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <path d="M24,184 L41.1,184 L58.3,184 L75.4,184 L92.5,184 L109.7,184 L126.8,184 L143.9,184 L161,180.1 L178.2,184 L195.3,184 L212.4,184 L229.6,184 L246.7,183 L263.8,184 L281,184 L298.1,184 L315.2,179.2 L332.3,175.3 L349.5,184 L366.6,184 L383.7,184 L400.9,184 L418,154 L418.0,186.0 L24.0,186.0 Z" fill="url(#sparkFill-dark)"/>
+  <path d="M24,184 L41.1,184 L58.3,184 L75.4,184 L92.5,184 L109.7,184 L126.8,184 L143.9,184 L161,180.1 L178.2,184 L195.3,184 L212.4,184 L229.6,184 L246.7,183 L263.8,184 L281,184 L298.1,184 L315.2,179.2 L332.3,175.3 L349.5,184 L366.6,184 L383.7,184 L400.9,184 L418,154" stroke="#8B86C4" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
   <circle cx="418" cy="154" r="3" fill="#8B86C4"/>
   <text x="24" y="198" fill="#646A7F" font-size="10" class="mono">Last 24 weeks activity</text>
-  <text x="418" y="198" text-anchor="end" fill="#646A7F" font-size="10" class="mono">27 commits · 1 stars</text>
+  <text x="418" y="198" text-anchor="end" fill="#646A7F" font-size="10" class="mono">35 commits · 1 stars</text>
 </svg>
