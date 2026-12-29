@@ -1,8 +1,8 @@
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
-    <img alt="Brikal Adhitama Santoso — Desktop Apps, Web &amp; Mobile, Indie Games" src="./assets/banner-dark.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg?v=2" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg?v=2" />
+    <img alt="Brikal Adhitama Santoso — Desktop Apps, Web &amp; Mobile, Indie Games" src="./assets/banner-dark.svg?v=2" width="100%" />
   </picture>
 </div>
 
@@ -102,12 +102,12 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg" />
-    <img alt="GitHub Overview" src="./assets/stats-dark.svg" width="48.5%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg?v=2" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg?v=2" />
+    <img alt="GitHub Overview" src="./assets/stats-dark.svg?v=2" width="48.5%" />
   </picture>&nbsp;&nbsp;<picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/langs-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/langs-light.svg" />
-    <img alt="Most Used Languages" src="./assets/langs-dark.svg" width="48.5%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/langs-dark.svg?v=2" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/langs-light.svg?v=2" />
+    <img alt="Most Used Languages" src="./assets/langs-dark.svg?v=2" width="48.5%" />
   </picture>
 </p>
