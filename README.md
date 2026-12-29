@@ -1,15 +1,15 @@
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg?v=2" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg?v=2" />
-    <img alt="Brikal Adhitama Santoso — Desktop Apps, Web &amp; Mobile, Indie Games" src="./assets/banner-dark.svg?v=2" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark-v2.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light-v2.svg" />
+    <img alt="Brikal Adhitama Santoso â€” Desktop Apps, Web &amp; Mobile, Indie Games" src="./assets/banner-dark-v2.svg" width="100%" />
   </picture>
 </div>
 
 <br />
 
 <p align="center">
-  <strong>Brikal Adhitama Santoso</strong> · Developer from Indonesia.<br />
+  <strong>Brikal Adhitama Santoso</strong> Â· Developer from Indonesia.<br />
   Building calm Windows 11 desktop apps, web &amp; mobile products, and indie games.
 </p>
 
@@ -20,26 +20,26 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/BrikalAdhitama/BitChord-Win11"><strong>BitChord — Windows 11 Edition</strong></a><br />
-      <sub><code>TypeScript</code> · <code>Electron</code> · <code>React</code></sub>
+      <a href="https://github.com/BrikalAdhitama/BitChord-Win11"><strong>BitChord â€” Windows 11 Edition</strong></a><br />
+      <sub><code>TypeScript</code> Â· <code>Electron</code> Â· <code>React</code></sub>
       <p>
         Custom Windows 11 desktop music player with live OS accent &amp; Cover Art theming, matte/glassy UI modes, floating Mini Player, 10-band EQ, local Replay stats, and offline playback.
       </p>
-      <a href="https://github.com/BrikalAdhitama/BitChord-Win11/releases/latest">Download</a> · <a href="https://github.com/BrikalAdhitama/BitChord-Win11">Source</a>
+      <a href="https://github.com/BrikalAdhitama/BitChord-Win11/releases/latest">Download</a> Â· <a href="https://github.com/BrikalAdhitama/BitChord-Win11">Source</a>
     </td>
     <td width="50%" valign="top">
       <a href="https://sipenta-five.vercel.app"><strong>SIPENTA</strong></a><br />
-      <sub><code>Nuxt 3</code> · <code>Capacitor</code> · <code>Supabase</code> · <code>Python</code></sub>
+      <sub><code>Nuxt 3</code> Â· <code>Capacitor</code> Â· <code>Supabase</code> Â· <code>Python</code></sub>
       <p>
         Multiplatform web &amp; mobile system for automated university thesis seminar scheduling powered by a custom Python Genetic Algorithm service.
       </p>
-      <a href="https://sipenta-five.vercel.app">Live App</a> · <sub>Private Repo</sub>
+      <a href="https://sipenta-five.vercel.app">Live App</a> Â· <sub>Private Repo</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/BrikalAdhitama/Project-CIHUY"><strong>CIHUY — Control It, Hold Yourself</strong></a><br />
-      <sub><code>Dart</code> · <code>Flutter</code></sub>
+      <a href="https://github.com/BrikalAdhitama/Project-CIHUY"><strong>CIHUY â€” Control It, Hold Yourself</strong></a><br />
+      <sub><code>Dart</code> Â· <code>Flutter</code></sub>
       <p>
         Cross-platform mobile app for smoking cessation therapy with progress tracking and guided daily habit recovery.
       </p>
@@ -47,7 +47,7 @@
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/BrikalAdhitama/after-hours"><strong>After Hours</strong></a><br />
-      <sub><code>GDScript</code> · <code>Godot 4</code></sub>
+      <sub><code>GDScript</code> Â· <code>Godot 4</code></sub>
       <p>
         Atmospheric school-setting horror adventure game built from scratch in Godot 4 with focus on lighting and sound design.
       </p>
@@ -60,8 +60,8 @@
 
 ### Open Source
 
-- **[TeamBitChord/BitChord](https://github.com/TeamBitChord/BitChord)** — Track-matching bugfix in Kotlin Multiplatform ([#2690](https://github.com/TeamBitChord/BitChord/pull/2690))
-- **[TeamBitChord/BitChord-PC](https://github.com/TeamBitChord/BitChord-PC)** — Windows UX, full-screen, taskbar progress &amp; track-matcher fixes ([#116](https://github.com/TeamBitChord/BitChord-PC/pull/116) · [#117](https://github.com/TeamBitChord/BitChord-PC/pull/117) · [#118](https://github.com/TeamBitChord/BitChord-PC/pull/118) · [#119](https://github.com/TeamBitChord/BitChord-PC/pull/119) · [#120](https://github.com/TeamBitChord/BitChord-PC/pull/120))
+- **[TeamBitChord/BitChord](https://github.com/TeamBitChord/BitChord)** â€” Track-matching bugfix in Kotlin Multiplatform ([#2690](https://github.com/TeamBitChord/BitChord/pull/2690))
+- **[TeamBitChord/BitChord-PC](https://github.com/TeamBitChord/BitChord-PC)** â€” Windows UX, full-screen, taskbar progress &amp; track-matcher fixes ([#116](https://github.com/TeamBitChord/BitChord-PC/pull/116) Â· [#117](https://github.com/TeamBitChord/BitChord-PC/pull/117) Â· [#118](https://github.com/TeamBitChord/BitChord-PC/pull/118) Â· [#119](https://github.com/TeamBitChord/BitChord-PC/pull/119) Â· [#120](https://github.com/TeamBitChord/BitChord-PC/pull/120))
 
 <details>
   <summary><sub>View PR breakdown</sub></summary>
@@ -102,12 +102,12 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg?v=2" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg?v=2" />
-    <img alt="GitHub Overview" src="./assets/stats-dark.svg?v=2" width="48.5%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg" />
+    <img alt="GitHub Overview" src="./assets/stats-dark.svg" width="48.5%" />
   </picture>&nbsp;&nbsp;<picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/langs-dark.svg?v=2" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/langs-light.svg?v=2" />
-    <img alt="Most Used Languages" src="./assets/langs-dark.svg?v=2" width="48.5%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/langs-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/langs-light.svg" />
+    <img alt="Most Used Languages" src="./assets/langs-dark.svg" width="48.5%" />
   </picture>
 </p>
