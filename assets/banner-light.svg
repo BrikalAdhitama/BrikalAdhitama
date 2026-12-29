@@ -1,5 +1,5 @@
-<svg width="900" height="220" viewBox="0 0 900 220" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Brikal Adhitama — Desktop Apps, Web &amp; Mobile, Indie Games">
-  <title>Brikal Adhitama</title>
+<svg width="900" height="220" viewBox="0 0 900 220" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Brikal Adhitama Santoso — Desktop Apps, Web &amp; Mobile, Indie Games">
+  <title>Brikal Adhitama Santoso</title>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="900" y2="220" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#F8F9FC"/>
@@ -59,7 +59,7 @@
     </g>
 
     <!-- Main heading -->
-    <text x="36" y="114" fill="#14161F" font-size="38" font-weight="700" letter-spacing="-0.8" class="sans">Brikal Adhitama</text>
+    <text x="36" y="113" fill="#14161F" font-size="34" font-weight="700" letter-spacing="-0.7" class="sans">Brikal Adhitama Santoso</text>
     <text x="36" y="146" fill="#4A5064" font-size="15.5" font-weight="500" class="sans">Desktop Apps · Web &amp; Mobile · Indie Games</text>
     <text x="36" y="178" fill="#697086" font-size="12.5" font-weight="400" class="sans">Crafting matte Windows 11 desktop software, cross-platform apps &amp; open-source tooling.</text>
 

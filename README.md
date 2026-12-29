@@ -2,7 +2,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
-    <img alt="Brikal Adhitama — Desktop Apps, Web &amp; Mobile, Indie Games" src="./assets/banner-dark.svg" width="100%" />
+    <img alt="Brikal Adhitama Santoso — Desktop Apps, Web &amp; Mobile, Indie Games" src="./assets/banner-dark.svg" width="100%" />
   </picture>
 </div>
 
